@@ -1,4 +1,5 @@
-Version 1
+## Version 1
+
 • Scanner les produits
 • Saisir la date de péremption
 • Classer par catégorie (liquide, etc)
@@ -6,7 +7,8 @@ Version 1
 • Notification à 2 jours de la date de péremption
 • Possibilité de faire de même pour les articles sans code barre
 
-Version 2
+## Version 2
+
 • Possibilité d’ajouter la multiplicité sur les ingrédients
 • Possibilité d’enlever des ingrédients
 • Possibilité de supprimer des ingrédients
